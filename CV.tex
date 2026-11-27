@@ -232,6 +232,15 @@
           \resumeItemListEnd
 
         \resumeProjectHeading
+          {\textbf{ML-Enhanced American Option Pricing} $|$ \emph{Python, Scikit-Learn, XGBoost, NumPy}}{Aug 2025 -- Mar 2026}
+          \resumeItemListStart
+            \resumeItem{Implemented the Longstaff--Schwartz Monte Carlo algorithm over Geometric Brownian Motion paths, replacing its polynomial continuation-value regression with random forest, XGBoost, and MLP models}
+            \resumeItem{Benchmarked all models against an $O(n^2)$ binomial tree across 81 market scenarios varying maturity, volatility, strike, and rate; hyperparameter tuning cut RMSE by up to 80\%, with paired t-tests confirming significance ($p < 0.001$)}
+            \resumeItem{Found that heavily regularized models dominate because of the low signal-to-noise ratio of Monte Carlo data, and characterized a 35$\times$ latency gap between the fastest model (polynomial) and the most accurate (MLP)}
+            \resumeItem{Code: \href{https://github.com/akhan531/Monte-Carlo-Option-Pricing-Engine}{\underline{github.com/akhan531/Monte-Carlo-Option-Pricing-Engine}}}
+          \resumeItemListEnd
+
+        \resumeProjectHeading
           {\textbf{Finite State Automata Simulator} $|$ \emph{JavaScript, TypeScript, Vis.js}}{Jul 2025}
           \resumeItemListStart
             \resumeItem{Built an interactive deterministic automata simulator with real-time state visualization; deployed to the Rutgers CS Department as an instructional tool supporting 200+ students}
